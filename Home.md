@@ -1,1 +1,1 @@
-Welcome to the stellar-simulator wiki!
+Overall Description of the Stellar SCP Simulator
