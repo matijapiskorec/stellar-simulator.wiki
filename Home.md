@@ -1,1 +1,0 @@
-Overall Description of the Stellar SCP Simulator
