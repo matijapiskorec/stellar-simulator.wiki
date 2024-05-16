@@ -4,6 +4,8 @@ The Stellar SCP Simulator project aims to simulate the Stellar Consensus Protoco
 Architecture
 The architecture of the Stellar SCP Simulator is modular, with each component responsible for a specific part of the simulation process. The main components include:
 
+
+
 Simulator: The core of the system that manages the simulation process.
 Node: Represents a single node in the Stellar network.
 Event: Defines events that occur within the simulation.
